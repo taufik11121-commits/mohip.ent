@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@layer base {
+  @media print {
+    .no-print {
+      display: none !important;
+    }
+    
+    body {
+      background: white !important;
+      padding: 0 !important;
+      margin: 0 !important;
+    }
+
+    .print-only {
+      display: block !important;
+    }
+
+    .card, .bg-white {
+      box-shadow: none !important;
+      border: 1px solid #e5e7eb !important;
+    }
+
+    table {
+      width: 100% !important;
+      border-collapse: collapse !important;
+    }
+
+    th, td {
+      border: 1px solid #e5e7eb !important;
+      padding: 8px !important;
+    }
+  }
+
+  .print-only {
+    display: none;
+  }
+}

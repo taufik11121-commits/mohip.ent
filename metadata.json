@@ -1,0 +1,5 @@
+{
+  "name": "Mohip Enterprise Chemical Ledger",
+  "description": "A comprehensive chemical inventory and sales ledger management system with role-based access, automated unit conversion, and detailed reporting.",
+  "requestFramePermissions": []
+}
